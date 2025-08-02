@@ -1,0 +1,77 @@
+.bg-container {
+  background-image: linear-gradient(to left, #e2a139, #f9d423);
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.innerContainer {
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  padding: 32px;
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading {
+  font-family: 'Roboto', sans-serif;
+  font-size: 36px;
+  color: #a35200;
+  margin-bottom: 8px;
+  text-align: center;
+}
+
+.para {
+  font-family: 'Roboto', sans-serif;
+  font-size: 20px;
+  color: #334155;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.coin {
+  width: 180px;
+  margin: 20px 0;
+}
+
+.Toss {
+  background-color: #f9d423;
+  font-family: 'Roboto';
+  font-size: 18px;
+  color: #a35200;
+  border: none;
+  border-radius: 6px;
+  width: 120px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.resultContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+  padding: 0;
+}
+
+.child {
+  font-family: 'Roboto';
+  font-size: 18px;
+  color: #475569;
+}
+
+@media (min-width: 768px) {
+  .resultContainer {
+    flex-direction: row;
+    justify-content: center;
+    gap: 30px;
+  }
+}
